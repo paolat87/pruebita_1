@@ -1,0 +1,4 @@
+book_filename: "series_de_tiempo_bookdown"
+output_dir: "docs"
+clean_envir: true
+
